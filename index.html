@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-PT">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101114"><title>O Desafio</title><link rel="stylesheet" href="css/game.css"></head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Jogo de corrida"></canvas>
+    <div class="hud" aria-live="polite"><span id="lap">VOLTA 1/2</span><span id="position">POSIÇÃO 4.º</span></div>
+    <section id="startScreen" class="overlay panel"><p class="eyebrow">AIA · ALGARVE</p><h1>O DESAFIO</h1><p>Tens o que é preciso para conquistar o primeiro lugar?</p><button id="startButton">INICIAR CORRIDA</button><small>Setas ou WASD para conduzir</small></section>
+    <section id="countdown" class="countdown" aria-live="assertive" hidden></section>
+    <section id="result" class="overlay panel" hidden></section>
+    <div class="touch-controls" aria-label="Controlos de corrida">
+      <button data-key="left" aria-label="Virar à esquerda">◀</button><button data-key="brake" aria-label="Travar">▼</button><button data-key="accelerate" aria-label="Acelerar">▲</button><button data-key="right" aria-label="Virar à direita">▶</button>
+    </div>
+  </main>
+  <script src="js/game.js"></script>
+</body></html>
